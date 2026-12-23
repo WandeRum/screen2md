@@ -1,0 +1,13 @@
+interface:
+  display_name: Screen2MD Vision
+  short_description: Transcribe screen subtitles directly with vision
+  default_prompt: Use $screen2md-vision to extract this screen recording into Markdown.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

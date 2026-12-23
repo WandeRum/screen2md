@@ -1,0 +1,13 @@
+interface:
+  display_name: Screen2MD OCR
+  short_description: Extract subtitles with OCR and visual verification
+  default_prompt: Use $screen2md-ocr to extract this screen recording into Markdown.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

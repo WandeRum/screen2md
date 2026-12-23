@@ -1,0 +1,158 @@
+{
+  "dialogue": {
+    "rows": [
+      {
+        "size": [
+          470,
+          455
+        ],
+        "chars": 210,
+        "edits": {
+          "raw": 2,
+          "vision": 0,
+          "ocr": 0
+        }
+      },
+      {
+        "size": [
+          470,
+          620
+        ],
+        "chars": 191,
+        "edits": {
+          "raw": 0,
+          "vision": 0,
+          "ocr": 0
+        }
+      },
+      {
+        "size": [
+          470,
+          229
+        ],
+        "chars": 109,
+        "edits": {
+          "raw": 0,
+          "vision": 0,
+          "ocr": 0
+        }
+      },
+      {
+        "size": [
+          470,
+          711
+        ],
+        "chars": 289,
+        "edits": {
+          "raw": 4,
+          "vision": 0,
+          "ocr": 0
+        }
+      },
+      {
+        "size": [
+          470,
+          485
+        ],
+        "chars": 245,
+        "edits": {
+          "raw": 3,
+          "vision": 0,
+          "ocr": 0
+        }
+      },
+      {
+        "size": [
+          470,
+          415
+        ],
+        "chars": 188,
+        "edits": {
+          "raw": 2,
+          "vision": 0,
+          "ocr": 0
+        }
+      }
+    ],
+    "text": {
+      "raw": 1234.5,
+      "vision": 1239.75,
+      "ocr": 1248.0
+    },
+    "skills": {
+      "vision": 624.25,
+      "ocr": 725
+    },
+    "seconds": {
+      "vision": 17.15,
+      "ocr": 18.87,
+      "tesseract": 9.35
+    }
+  },
+  "subtitles": {
+    "rows": [
+      {
+        "size": [
+          987,
+          285
+        ],
+        "chars": 103,
+        "edits": {
+          "raw": 18,
+          "vision": 0,
+          "ocr": 0
+        }
+      },
+      {
+        "size": [
+          987,
+          420
+        ],
+        "chars": 127,
+        "edits": {
+          "raw": 31,
+          "vision": 1,
+          "ocr": 1
+        }
+      },
+      {
+        "size": [
+          987,
+          579
+        ],
+        "chars": 201,
+        "edits": {
+          "raw": 49,
+          "vision": 1,
+          "ocr": 0
+        }
+      },
+      {
+        "size": [
+          987,
+          579
+        ],
+        "chars": 218,
+        "edits": {
+          "raw": 38,
+          "vision": 1,
+          "ocr": 1
+        }
+      }
+    ],
+    "text": {
+      "raw": 628.75,
+      "vision": 668.75,
+      "ocr": 668.75
+    },
+    "skills": {
+      "vision": 624.25,
+      "ocr": 725
+    },
+    "seconds": {
+      "vision": 17.06,
+      "ocr": 21.28,
+      "tesseract": 4.79
+    }
+  }
+}
